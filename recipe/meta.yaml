@@ -3,7 +3,7 @@
 
 package:
   name: r-sparkxgb
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c5a5314c11581a82575fcecfd6c0feea6702836dabd26dd75ee2c476a7dcd6ee
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
